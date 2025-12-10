@@ -259,8 +259,10 @@ img {
 }
 
 .code-card {
-    background: rgba(20, 20, 20, 0.8);
-    border: 1px solid var(--glass-border);
+    background: linear-gradient(145deg, #263228, #1a1a1a);
+    /* Dark green to black */
+    border: 1px solid rgba(126, 161, 114, 0.2);
+    /* Subtle primary color border */
     border-radius: 15px;
     padding: 1.5rem;
     width: 100%;
