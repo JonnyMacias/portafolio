@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App de Finanzas | Detalles del Proyecto</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Reuse specific styles for the detail page */
+        .project-hero {
+            padding-top: 120px;
+            padding-bottom: 60px;
+            text-align: center;
+        }
+
+        .project-showcase {
+            margin-top: 50px;
+            display: grid;
+            gap: 40px;
+        }
+
+        .showcase-item {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .showcase-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .showcase-image:hover {
+            transform: translateY(-5px);
+        }
+
+        .showcase-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .showcase-desc {
+            max-width: 800px;
+            text-align: center;
+        }
+
+        .showcase-desc h3 {
+            color: var(--primary-color, #64ffda);
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .tech-stack-detail {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .back-nav {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        @media (min-width: 768px) {
+            .showcase-item:nth-child(even) {
+                flex-direction: row-reverse;
+            }
+
+            .showcase-item:nth-child(odd) {
+                flex-direction: row;
+            }
+
+            .showcase-image {
+                flex: 1;
+                /* Vertical images might need a max-width limitation to not look too huge */
+                max-width: 400px;
+                margin: 0 auto;
+            }
+
+            .showcase-desc {
+                flex: 1;
+                text-align: left;
+                padding: 0 20px;
+            }
+        }
+
+        /* Specific adjustment for mobile layout screenshots if they are portrait */
+        .showcase-image.portrait-mode {
+            max-width: 350px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="back-nav">
+        <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Volver</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="project-hero">
+            <div class="container">
+                <span class="greeting">Detalles del Proyecto</span>
+                <h1 class="title">App de <span class="gradient-text">Finanzas Personales</span></h1>
+                <p class="description" style="max-width: 800px; margin: 0 auto;">
+                    Aplicación móvil multiplataforma diseñada para el control total de ingresos y egresos, tanto
+                    personales como para pequeños negocios.
+                </p>
+
+                <div class="tech-stack-detail">
+                    <span class="tags">Flutter</span>
+                    <span class="tags">Dart</span>
+                    <span class="tags">Firebase Auth</span>
+                    <span class="tags">Cloud Firestore</span>
+                    <span class="tags">Charts</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Details Section -->
+        <section class="section">
+            <div class="container">
+                <div class="glass" style="padding: 40px; margin-bottom: 60px;">
+                    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 20px;">Sobre el <span
+                            class="highlight">Proyecto</span></h2>
+                    <p style="margin-bottom: 20px; line-height: 1.8;">
+                        Mantener un registro claro de las finanzas es clave para el crecimiento económico. Esta
+                        aplicación fue creada para ofrecer una herramienta sencilla pero potente que permite a los
+                        usuarios registrar transacciones en movimiento, categorizar gastos y visualizar su salud
+                        financiera al instante.
+                    </p>
+                    <p style="line-height: 1.8;">
+                        Desarrollada con <strong>Flutter</strong> para garantizar una experiencia fluida tanto en iOS
+                        como en Android, y respaldada por <strong>Firebase</strong> para la sincronización de datos en
+                        tiempo real y autenticación segura.
+                    </p>
+                </div>
+
+                <div class="project-showcase">
+
+                    <!-- Feature 1 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image portrait-mode">
+                            <img src="assets/finanzas-img/Resumen de finanzasPersonales.png" alt="Resumen de Finanzas">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Dashboard Personal</h3>
+                            <p>Vista general intuitiva que muestra el balance actual, ingresos y gastos del mes.
+                                Gráficos visuales permiten entender rápidamente los hábitos de consumo y las tendencias
+                                de ahorro.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image portrait-mode">
+                            <img src="assets/finanzas-img/registroMovimientos.png" alt="Registro de Movimientos">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Registro Rápido</h3>
+                            <p>Interfaz optimizada para agregar transacciones en segundos. Permite seleccionar
+                                categorías, fechas y añadir notas, facilitando la captura de datos en el momento en que
+                                ocurren.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image portrait-mode">
+                            <img src="assets/finanzas-img/listadeRegistros(modificar,elimina).png"
+                                alt="Lista de Registros">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Gestión de Historial</h3>
+                            <p>Control total sobre los registros pasados. Los usuarios pueden consultar el historial
+                                detallado, filtrar por períodos y realizar ediciones o eliminaciones si cometieron algún
+                                error.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image portrait-mode">
+                            <img src="assets/finanzas-img/EstadoResultadosNegocio.png" alt="Resultados de Negocio">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Módulo de Negocios</h3>
+                            <p>Funcionalidad extendida para separar las finanzas personales de las empresariales. Genera
+                                un estado de resultados simplificado, ayudando a los emprendedores a conocer la
+                                rentabilidad real de su negocio.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section contact" style="margin-top: 50px;">
+            <div class="container" style="text-align: center;">
+                <h2 class="section-title">¿Tienes una idea para <span class="highlight">App Móvil?</span></h2>
+                <div class="hero-btns" style="justify-content: center;">
+                    <a href="index.html#contacto" class="btn btn-primary">Contáctame <i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Jonny Macias. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional | Desarrollador de Software</title>
+    <meta name="description" content="Portafolio de proyectos y habilidades de desarrollo de software.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Dev<span class="highlight">Portafolio</span>.</a>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                    <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                    <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="greeting">Hola, soy</span>
+                    <h1 class="title">Jonny Macias <br><span class="gradient-text">Desarrollador Full
+                            Stack</span></h1>
+                    <p class="description">
+                        Transformo ideas complejas en experiencias digitales elegantes y funcionales.
+                        Especializado en construir aplicaciones web modernas y escalables.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#proyectos" class="btn btn-primary">Ver Proyectos <i
+                                class="fas fa-arrow-right"></i></a>
+                        <a href="#contacto" class="btn btn-outline">Contáctame</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/JonnyMacias" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-card glass">
+                        <div class="card-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="card-body">
+                            <pre><code><span class="keyword">class</span> <span class="class-name">Desarrollador</span> {
+  <span class="keyword">constructor</span>() {
+    <span class="this">this</span>.nombre = <span class="string">"Jonny Macias"</span>;
+    <span class="this">this</span>.rol = <span class="string">"Full Stack"</span>;
+    <span class="this">this</span>.pasion = <span class="string">"Programar"</span>;
+  }
+
+  <span class="function">crearFuturo</span>() {
+    <span class="return">return</span> <span class="string">"Innovación"</span>;
+  }
+}</code></pre>
+                        </div>
+                    </div>
+                    <div class="glow-circle"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="sobre-mi" class="section about">
+            <div class="container">
+                <h2 class="section-title">Sobre <span class="highlight">Mí</span></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            Egresado de Ingeniería en Sistemas Computacionales con especialidad en Inteligencia
+                            Artificial. Experiencia en desarrollo web y móvil, redes neuronales y visión por
+                            computadora. Lideré un proyecto de interpretación de LSM entrenando modelos propios. Me
+                            gusta resolver problemas complejos y tengo un razonamiento sólido para encontrar soluciones
+                            eficientes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="habilidades" class="section skills">
+            <div class="container">
+                <h2 class="section-title">Mis <span class="highlight">Habilidades</span></h2>
+                <div class="skills-grid">
+                    <div class="skill-card glass">
+                        <i class="fas fa-code skill-icon"></i>
+                        <h3>Frontend & Mobile</h3>
+                        <p>Flutter, Dart, HTML, CSS, JavaScript</p>
+                    </div>
+                    <div class="skill-card glass">
+                        <i class="fas fa-server skill-icon"></i>
+                        <h3>Backend</h3>
+                        <p>Java, Spring Boot, Python, Flask</p>
+                    </div>
+                    <div class="skill-card glass">
+                        <i class="fas fa-cloud skill-icon"></i>
+                        <h3>Cloud & DevOps</h3>
+                        <p>AWS, Google Cloud, Docker, Git, Linux</p>
+                    </div>
+                    <div class="skill-card glass">
+                        <i class="fas fa-database skill-icon"></i>
+                        <h3>Datos y Conceptos</h3>
+                        <p>SQL, MySQL, SQLite, PostgreSQL, Mongo DB, Firebase, POO, Lógica funcional</p>
+                    </div>
+                    <div class="skill-card glass">
+                        <i class="fas fa-cogs skill-icon"></i>
+                        <h3>Herramientas de Negocio</h3>
+                        <p>Odoo, n8n, Office 365, postman</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="proyectos" class="section projects">
+            <div class="container">
+                <h2 class="section-title">Proyectos <span class="highlight">Destacados</span></h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <!-- Placeholder for project image -->
+                            <div class="img-placeholder gradient-1"></div>
+                            <div class="project-links">
+                                <a href="pyme.html" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Aplicación de Gestión PyME</h3>
+                            <p>Plataforma integral diseñada para optimizar la gestión de solicitudes de clientes en
+                                despachos PyME. Facilita el seguimiento de tareas, integración automatizada con ClickUp
+                                y mejora la comunicación entre el equipo, asegurando una atención eficiente.
+                            </p>
+                            <div class="tags">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>MongoDB</span>
+                                <span>ClickUp</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="img-placeholder gradient-2"></div>
+                            <div class="project-links">
+                                <a href="lsm.html" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Interpretación de LSM</h3>
+                            <p>Aplicacion web para la interpretación de LSM y enseñanza del LSM</p>
+                            <div class="tags">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>TensorFlow</span>
+                                <span>MongoDB</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="img-placeholder gradient-3"></div>
+                            <div class="project-links">
+                                <a href="finanzas.html" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>App de Finanzas</h3>
+                            <p>Sistema de gestión de finanzas personales y de negocio</p>
+                            <div class="tags">
+                                <span>Flutter</span>
+                                <span>Dart</span>
+                                <span>Firebase</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="img-placeholder gradient-4"></div>
+                            <div class="project-links">
+                                <a href="https://github.com/JonnyMacias/Preprocesamiento_Img" class="icon-link"><i
+                                        class="fab fa-github"></i></a>
+                                <a href="ocr.html" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Preprocesamiento de imagenes</h3>
+                            <p>Este proyecto permite sacar el contorno de imagenes y su Freeman Chain Code</p>
+                            <div class="tags">
+                                <span>Java</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Vamos a <span class="highlight">Trabajar</span></h2>
+                <div class="contact-wrapper glass"
+                    style="display: block; background: transparent; border: none; box-shadow: none;">
+                    <div class="contact-info" style="width: 100%; text-align: center; border-radius: 20px;">
+                        <h3>¿Tienes un proyecto en mente?</h3>
+                        <p style="margin-bottom: 30px;">Estoy disponible para trabajos freelance y oportunidades de
+                            tiempo completo. ¡Hablemos!</p>
+                        <div class="contact-details"
+                            style="display: flex; justify-content: center; gap: 30px; margin-bottom: 40px; flex-wrap: wrap;">
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>maciasjonny2002@gmail.com</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Leon, GTO</span>
+                            </div>
+                        </div>
+                        <a href="mailto:maciasjonny2002@gmail.com" class="btn btn-primary">
+                            Enviar Correo <i class="fas fa-paper-plane" style="margin-left: 10px;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Jonny Macias. Todos los derechos reservados.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/JonnyMacias"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

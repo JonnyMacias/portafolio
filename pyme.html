@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicación PyME | Detalles del Proyecto</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Specific styles for the detail page */
+        .project-hero {
+            padding-top: 120px;
+            padding-bottom: 60px;
+            text-align: center;
+        }
+
+        .project-showcase {
+            margin-top: 50px;
+            display: grid;
+            gap: 40px;
+        }
+
+        .showcase-item {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .showcase-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .showcase-image:hover {
+            transform: translateY(-5px);
+        }
+
+        .showcase-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .showcase-desc {
+            max-width: 800px;
+            text-align: center;
+        }
+
+        .showcase-desc h3 {
+            color: var(--primary-color, #64ffda);
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .tech-stack-detail {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .back-nav {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        @media (min-width: 768px) {
+            .showcase-item:nth-child(even) {
+                flex-direction: row-reverse;
+            }
+
+            .showcase-item:nth-child(odd) {
+                flex-direction: row;
+            }
+
+            .showcase-image {
+                flex: 1;
+            }
+
+            .showcase-desc {
+                flex: 1;
+                text-align: left;
+                padding: 0 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="back-nav">
+        <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Volver</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="project-hero">
+            <div class="container">
+                <span class="greeting">Detalles del Proyecto</span>
+                <h1 class="title">Aplicación de Gestión <span class="gradient-text">PyME</span></h1>
+                <p class="description" style="max-width: 800px; margin: 0 auto;">
+                    Una solución integral para la optimización de procesos internos, gestión de tickets y comunicación
+                    fluida en despachos contables y administrativos.
+                </p>
+
+                <div class="tech-stack-detail">
+                    <span class="tags">Python</span>
+                    <span class="tags">Flask</span>
+                    <span class="tags">MongoDB</span>
+                    <span class="tags">ClickUp API</span>
+                    <span class="tags">HTML/CSS</span>
+                    <span class="tags">JavaScript</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Details Section -->
+        <section class="section">
+            <div class="container">
+                <div class="glass" style="padding: 40px; margin-bottom: 60px;">
+                    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 20px;">Sobre el <span
+                            class="highlight">Proyecto</span></h2>
+                    <p style="margin-bottom: 20px; line-height: 1.8;">
+                        Este sistema fue desarrollado para satisfacer la necesidad de un despacho PyME de centralizar la
+                        recepción y seguimiento de solicitudes de clientes. Antes de esta implementación, las peticiones
+                        llegaban por múltiples canales (correo, WhatsApp, llamadas) generando desorganización y olvidos.
+                    </p>
+                    <p style="line-height: 1.8;">
+                        La aplicación actúa como un portal de clientes que se sincroniza automáticamente con
+                        <strong>ClickUp</strong>, la herramienta de gestión de proyectos utilizada internamente por el
+                        equipo. Esto permite que los clientes tengan una interfaz sencilla para crear "Tickets",
+                        mientras que el equipo operativo recibe tareas estructuradas en su flujo de trabajo habitual sin
+                        necesidad de transcripción manual.
+                    </p>
+                </div>
+
+                <div class="project-showcase">
+
+                    <!-- Feature 1 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/pyme-img/nuevoTicket.png" alt="Pantalla de creación de nuevo ticket">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Creación de Solicitudes Simplificada</h3>
+                            <p>Interfaz intuitiva para que los clientes puedan levantar nuevos requerimientos. El
+                                formulario valida la información necesaria y categoriza la solicitud antes de enviarla,
+                                asegurando que el equipo tenga todo el contexto necesario desde el inicio.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/pyme-img/misTickets.png" alt="Listado de tickets">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Tablero de Control de Clientes</h3>
+                            <p>Los usuarios pueden visualizar el estado en tiempo real de todas sus solicitudes
+                                (Pendiente, En Proceso, Completado) directamente sincronizado con los estados de
+                                ClickUp. Esto reduce drásticamente las llamadas de seguimiento.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/pyme-img/chatdeCadaTicket.png" alt="Chat del ticket">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Comunicación Contextual</h3>
+                            <p>Cada ticket cuenta con su propio hilo de chat. Esto mantiene la conversación enfocada en
+                                la tarea específica, evitando la pérdida de información en hilos de correo interminables
+                                y permitiendo adjuntar archivos relevantes directamente a la tarea asociada.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/pyme-img/Configuraciones.png" alt="Panel de configuraciones">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Configuración y Soporte</h3>
+                            <p>Sección dedicada a la gestión del perfil de usuario, permitiendo la actualización de
+                                datos y la recarga de 'horas de atención'. Además, integra un canal de comunicación
+                                directo con soporte técnico para resolver dudas o incidencias de la aplicación.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section contact" style="margin-top: 50px;">
+            <div class="container" style="text-align: center;">
+                <h2 class="section-title">¿Te interesa un desarrollo <span class="highlight">similar?</span></h2>
+                <div class="hero-btns" style="justify-content: center;">
+                    <a href="index.html#contacto" class="btn btn-primary">Contáctame <i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Jonny Macias. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Reuse the theme toggle logic if it exists in script.js or add basic one here -->
+    <script src="script.js"></script>
+</body>
+
+</html>

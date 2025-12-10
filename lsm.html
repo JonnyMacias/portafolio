@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intérprete LSM | Detalles del Proyecto</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Reuse specific styles for the detail page */
+        .project-hero {
+            padding-top: 120px;
+            padding-bottom: 60px;
+            text-align: center;
+        }
+
+        .project-showcase {
+            margin-top: 50px;
+            display: grid;
+            gap: 40px;
+        }
+
+        .showcase-item {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .showcase-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .showcase-image:hover {
+            transform: translateY(-5px);
+        }
+
+        .showcase-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .showcase-desc {
+            max-width: 800px;
+            text-align: center;
+        }
+
+        .showcase-desc h3 {
+            color: var(--primary-color, #64ffda);
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .tech-stack-detail {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .back-nav {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        @media (min-width: 768px) {
+            .showcase-item:nth-child(even) {
+                flex-direction: row-reverse;
+            }
+
+            .showcase-item:nth-child(odd) {
+                flex-direction: row;
+            }
+
+            .showcase-image {
+                flex: 1;
+            }
+
+            .showcase-desc {
+                flex: 1;
+                text-align: left;
+                padding: 0 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="back-nav">
+        <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Volver</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="project-hero">
+            <div class="container">
+                <span class="greeting">Detalles del Proyecto</span>
+                <h1 class="title">Intérprete de <span class="gradient-text">LSM</span> y Aprendizaje</h1>
+                <p class="description" style="max-width: 800px; margin: 0 auto;">
+                    Plataforma web innovadora que utiliza Visión por Computadora e Inteligencia Artificial para
+                    interpretar la Lengua de Señas Mexicana (LSM) y facilitar su enseñanza.
+                </p>
+
+                <div class="tech-stack-detail">
+                    <span class="tags">Python</span>
+                    <span class="tags">Flask</span>
+                    <span class="tags">TensorFlow / Keras</span>
+                    <span class="tags">MediaPipe</span>
+                    <span class="tags">MongoDB</span>
+                    <span class="tags">HTML/CSS/JS</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Details Section -->
+        <section class="section">
+            <div class="container">
+                <div class="glass" style="padding: 40px; margin-bottom: 60px;">
+                    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 20px;">Sobre el <span
+                            class="highlight">Proyecto</span></h2>
+                    <p style="margin-bottom: 20px; line-height: 1.8;">
+                        Desarrollado como proyecto de <strong>Residencias Profesionales</strong>, esta iniciativa nace
+                        con el objetivo de romper barreras de comunicación para personas con discapacidad auditiva y
+                        oyentes que desean aprender LSM, demostrando cómo la tecnología puede tener un impacto social
+                        directo.
+                    </p>
+                    <p style="line-height: 1.8;">
+                        El sistema no solo funciona como un traductor en tiempo real utilizando la cámara web para
+                        reconocer gestos, sino que también incluye módulos educativos y un chatbot interactivo, todo
+                        impulsado por una arquitectura robusta de Deep Learning y procesamiento de imágenes.
+                    </p>
+                </div>
+
+                <div class="project-showcase">
+
+                    <!-- Feature 1 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/LSM-img/home.png" alt="Pantalla Principal">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Portal de Bienvenida</h3>
+                            <p>Una interfaz limpia y amigable que da la bienvenida a los usuarios, explicando la misión
+                                del proyecto y ofreciendo acceso rápido a las herramientas principales: Traductor,
+                                Diccionario y Práctica.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/LSM-img/deletreoconcamara.png" alt="Deletreo con Cámara">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Traducción en Tiempo Real</h3>
+                            <p>Utilizando modelos de visión por computadora entrenados específicamente, la aplicación
+                                reconoce gestos de las manos a través de la webcam y los "traduce" a texto en tiempo
+                                real, permitiendo una comunicación fluida.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/LSM-img/chatbotconcapara.png" alt="Chatbot con IA">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Asistente Inteligente Interactivo</h3>
+                            <p>Experiencia educativa inmersiva donde conversas directamente con un agente de IA. Lo
+                                revolucionario es la entrada de datos: tú "escribes" realizando las señas frente a la
+                                cámara, el sistema las traduce a texto en tiempo real y las envía al agente, quien te
+                                responde, permitiendo así una práctica fluida y contextual del LSM.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/LSM-img/diccionariosenas.png" alt="Diccionario de Señas">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Diccionario Digital de LSM</h3>
+                            <p>Biblioteca visual completa donde los estudiantes pueden consultar señas específicas. Cada
+                                entrada incluye demostraciones visuales y descripciones para asegurar la correcta
+                                ejecución del gesto.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/LSM-img/reentrenarmodelo.png" alt="Reentrenamiento del Modelo">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Sistema de Mejora Continua</h3>
+                            <p>Panel administrativo avanzado que permite capturar nuevos datos y reentrenar los modelos
+                                de IA. Esto asegura que el sistema evolucione y mejore su precisión con el tiempo,
+                                adaptándose a más variaciones de gestos.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section contact" style="margin-top: 50px;">
+            <div class="container" style="text-align: center;">
+                <h2 class="section-title">¿Interesado en <span class="highlight">IA y Visión?</span></h2>
+                <div class="hero-btns" style="justify-content: center;">
+                    <a href="index.html#contacto" class="btn btn-primary">Hablemos <i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Jonny Macias. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
