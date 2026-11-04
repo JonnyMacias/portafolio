@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Manager | Detalles del Proyecto</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .project-hero {
+            padding-top: 120px;
+            padding-bottom: 60px;
+            text-align: center;
+        }
+
+        .project-showcase {
+            margin-top: 50px;
+            display: grid;
+            gap: 40px;
+        }
+
+        .showcase-item {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .showcase-image {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .showcase-image:hover {
+            transform: translateY(-5px);
+        }
+
+        .showcase-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .showcase-desc {
+            max-width: 800px;
+            text-align: center;
+        }
+
+        .showcase-desc h3 {
+            color: var(--primary-color, #64ffda);
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .tech-stack-detail {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .back-nav {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .detail-list {
+            line-height: 1.9;
+            padding-left: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .showcase-item:nth-child(even) {
+                flex-direction: row-reverse;
+            }
+
+            .showcase-item:nth-child(odd) {
+                flex-direction: row;
+            }
+
+            .showcase-image {
+                flex: 1;
+            }
+
+            .showcase-desc {
+                flex: 1;
+                text-align: left;
+                padding: 0 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="back-nav">
+        <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Volver</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="project-hero">
+            <div class="container">
+                <span class="greeting">Detalles del Proyecto</span>
+                <h1 class="title">Marketing <span class="gradient-text">Manager</span></h1>
+                <p class="description" style="max-width: 800px; margin: 0 auto;">
+                    Plataforma de gestión y publicación multi-red para agencias de marketing digital.
+                </p>
+
+                <div class="tech-stack-detail">
+                    <span class="tags">Java 17</span>
+                    <span class="tags">Spring Boot</span>
+                    <span class="tags">Spring Security</span>
+                    <span class="tags">PostgreSQL</span>
+                    <span class="tags">Tailwind CSS</span>
+                    <span class="tags">JavaScript</span>
+                    <span class="tags">TikTok API</span>
+                    <span class="tags">LinkedIn API</span>
+                    <span class="tags">Meta Graph API</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="glass" style="padding: 40px; margin-bottom: 60px;">
+                    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 20px;">Resumen</h2>
+                    <p style="line-height: 1.8;">
+                        Sistema web full-stack para agencias de marketing digital que administran redes sociales de
+                        múltiples clientes. Permite cargar contenido una sola vez y programarlo para publicarse
+                        automáticamente en TikTok, LinkedIn y Facebook/Instagram, con vista de calendario, exportación a
+                        PDF/Excel y un modelo multi-tenant donde cada agencia (y su equipo) solo ve y gestiona sus
+                        propias empresas y contenido.
+                    </p>
+                </div>
+
+                <div class="glass" style="padding: 40px; margin-bottom: 60px; text-align: center;">
+                    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 10px;">API de TikTok <span
+                            class="highlight">aprobada y en producción</span></h2>
+                    <p style="margin-bottom: 25px; line-height: 1.8;">
+                        La integración con la Direct Post API de TikTok pasó la auditoría y está en modo
+                        <strong>Live</strong> (Production) con estatus <strong>Approved</strong>.
+                    </p>
+                    <div class="showcase-image" style="max-width: 1100px; margin: 0 auto;">
+                        <img src="assets/Marketing/1792004543921.jpg"
+                            alt="Panel de TikTok for Developers: Production Live, Direct Post API Approved">
+                    </div>
+                </div>
+
+                <div class="project-showcase">
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/Marketing/Screenshot%202026-11-04%20083645.png"
+                                alt="Marketing Manager - captura 1">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Carga y programación de contenido</h3>
+                            <p>Carga de contenido (imágenes, videos, carruseles, reels, historias) con selección de una
+                                o varias redes sociales a la vez, agrupando visualmente las publicaciones compartidas
+                                entre plataformas. La publicación es automática mediante un job recurrente cada minuto;
+                                si falla, el contenido se marca como fallido y se notifica por correo y por una campana
+                                en la interfaz, sin reintentos infinitos.</p>
+                        </div>
+                    </div>
+
+                    <div class="showcase-item">
+                        <div class="showcase-image">
+                            <img src="assets/Marketing/Screenshot%202026-11-04%20083708.png"
+                                alt="Marketing Manager - captura 2">
+                        </div>
+                        <div class="showcase-desc">
+                            <h3>Calendario visual y reportes</h3>
+                            <p>Calendario con vista previa de cada publicación (imagen/video, empresa, copy) y
+                                codificación por color según estatus: pendiente, revisado, aprobado, programado,
+                                publicado o error. Exporta reportes a PDF y Excel con miniaturas de contenido e iconos
+                                por red social.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass" style="padding: 40px; margin-top: 60px;">
+                    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 20px;">Qué <span
+                            class="highlight">hace</span></h2>
+                    <ul class="detail-list">
+                        <li>Integración real con las APIs de contenido de TikTok (OAuth2 + PKCE, subida de video por
+                            chunks, niveles de privacidad y divulgación de contenido comercial según los lineamientos de
+                            auditoría de TikTok), LinkedIn (UGC Posts API) y Facebook/Instagram (Graph API).</li>
+                        <li>Modelo de equipos: una cuenta "padre" puede crear usuarios "hijo" con permisos granulares por
+                            pantalla; todo el contenido y las empresas se comparten dentro del mismo equipo, aislado de
+                            otras agencias.</li>
+                        <li>Autenticación dual: login local (usuario/contraseña) y Google OAuth2/OIDC.</li>
+                    </ul>
+                </div>
+
+                <div class="glass" style="padding: 40px; margin-top: 40px;">
+                    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 20px;">Stack <span
+                            class="highlight">técnico</span></h2>
+                    <ul class="detail-list">
+                        <li><strong>Backend:</strong> Java 17, Spring Boot, Spring Security (OAuth2/OIDC + login por
+                            formulario), Spring Data JPA / Hibernate, arquitectura en capas
+                            (controller–service–repository).</li>
+                        <li><strong>Base de datos:</strong> PostgreSQL.</li>
+                        <li><strong>Frontend:</strong> HTML5, Tailwind CSS, JavaScript vanilla (sin framework),
+                            SweetAlert2, html2pdf.js para exportes.</li>
+                        <li><strong>Integraciones externas:</strong> TikTok Content Posting API, LinkedIn API, Meta Graph
+                            API (Facebook/Instagram), Google OAuth2, envío de correo vía SMTP (Gmail).</li>
+                        <li><strong>Infraestructura:</strong> despliegue como JAR ejecutable en servidor propio, tareas
+                            programadas con Spring @Scheduled para publicación automática y refresco de tokens OAuth.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="glass" style="padding: 40px; margin-top: 40px;">
+                    <h2 class="section-title" style="font-size: 2rem; margin-bottom: 20px;">Retos técnicos <span
+                            class="highlight">resueltos</span></h2>
+                    <ul class="detail-list">
+                        <li>Cumplimiento de los lineamientos de auditoría de la API de contenido de TikTok
+                            (consentimiento explícito, metadata editable según permisos reales de la cuenta,
+                            divulgación de contenido comercial).</li>
+                        <li>Subida de video por chunks respetando los límites reales de la API de TikTok (tamaño máximo
+                            por chunk, cálculo correcto de total_chunk_count).</li>
+                        <li>Diagnóstico y corrección de un bug de identificación en el login OIDC de Google que rompía el
+                            aislamiento de datos entre equipos, incluyendo una migración de datos segura y aditiva para
+                            recuperar la información mal asignada sin pérdida de datos.</li>
+                        <li>Diseño de un modelo de "agrupación visual" para contenido multi-red que evita duplicar
+                            registros en base de datos mientras permite edición/eliminación conjunta desde la interfaz.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section contact" style="margin-top: 50px;">
+            <div class="container" style="text-align: center;">
+                <h2 class="section-title">¿Te interesa un desarrollo <span class="highlight">similar?</span></h2>
+                <div class="hero-btns" style="justify-content: center;">
+                    <a href="index.html#contacto" class="btn btn-primary">Contáctame <i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Jonny Macias. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
